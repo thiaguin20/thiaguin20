@@ -1,48 +1,19 @@
-## Olá, eu sou o Thiago Henrique 👋
+# Thiago Henrique Piovan Costa
 
-Sou estudante de Sistemas de Informação e desenvolvedor em evolução constante, com foco em desenvolvimento mobile, web e soluções com IA. Tenho trabalhado com Flutter/Dart, aplicações web modernas, automações em Python e projetos próprios para portfólio, incluindo CRM mobile offline-first e criação de vídeos com inteligência artificial.
+Estudante de Sistemas de Informação na Toledo Prudente e estagiário de Suporte de TI no PROATI. Meu foco é **Back-end e DevOps**: desenvolvo APIs, automatizo testes e deploys e gosto de colocar soluções em uso.
 
-### Sobre mim
+## Projetos selecionados
 
-- 🎓 Sistemas de Informação - Centro Universitário Toledo Prudente
-- 📱 Desenvolvendo projetos mobile com Flutter e Dart
-- 🌐 Estudando e criando aplicações com React, Next.js, Node.js e TypeScript
-- 🤖 Explorando IA aplicada, automações em Python e geração de vídeos com IA
-- 🚀 Construindo projetos práticos para portfólio com a marca THDev
+- **[FrequênciaFácil](https://github.com/wendell-ramos/frequencia-facil)** — Projeto acadêmico em equipe. Contribuí para os ambientes Docker Compose, o CI/CD no GitHub Actions, a publicação de imagens no GHCR e o deploy em uma VPS Ubuntu. Também trabalhei na validação de restauração de backups.
+- **[Controle de Equipamentos](https://github.com/thiaguin20/controle-equipamentos-informatica)** — Aplicativo offline para empréstimo e devolução de equipamentos escolares. Usa Electron, React e SQLite e foi implantado em um terminal Windows em modo quiosque.
+- **[Docitha](https://github.com/thiaguin20/docitha)** — Cardápio digital para uma confeitaria real, com API REST em Node.js e Express, PostgreSQL via Supabase, autenticação JWT e painel administrativo em React.
 
-### Tecnologias e ferramentas
+## Também exploro
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,js,ts,react,nextjs,nodejs,express,docker,html,css,cs,git,vscode,visualstudio" alt="Flutter, Dart, Python, JavaScript, TypeScript, React, Next.js, Node.js, Express.js, Docker, HTML, CSS, C#, Git, VS Code e Visual Studio" />
-</div>
+- **Noct Live** — Protótipo que integra modelo de linguagem local, síntese de voz e Godot. O fluxo foi validado com eventos simulados.
+- **[Mini-CRM offline](https://github.com/thiaguin20/cliente-mobile)** — Aplicativo em Flutter e Dart com SQLite para organizar clientes e serviços.
 
-### Stack atual
+**Ferramentas:** Node.js, Express, PostgreSQL, Git, GitHub Actions, Docker Compose, Linux e Azure.  
+**Credencial:** Microsoft Applied Skills em implantação de aplicações com Azure Container Apps.
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</div>
-
-### Projetos e interesses
-
-- THDev CRM: aplicativo mobile offline-first para gestão simples de clientes.
-- Automações com Python e FFmpeg para fluxos de vídeo e produtividade.
-- Projetos web com React, Next.js, Node.js, Express.js e TypeScript.
-- Experimentos com IA generativa, vídeos com IA e soluções práticas para negócios.
-
-
-
-### Contato
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/thiago-piovan-578582313" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+[LinkedIn](https://www.linkedin.com/in/thiago-piovan-578582313/)
